@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Henrique Silva</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <div class="container" >
+        <nav>
+         <ul>
+           <li><a href="#sobre">Sobre mim </a></li>
+          <li><a href="#formacao">Formação</a></li>
+          <li><a href="#portfolio"> Portfólio</a></li>
+          <li><a href="#cursos">Cursos</a></li>
+
+           <li><a href="#contato">Contato</a></li>
+
+            </ul>
+      </nav>
+
+        <header>
+            <div class="center">
+                <img src="./img/Henrique.png" alt="Young man with glasses standing outdoors near industrial buildings wearing a blue shirt and backpack with a neutral expression">
+            </div>
+            <h1>Henrique Silva</h1>
+            <h2>Desenvolvedor web</h2>
+       </header>
+
+       <main>
+        <section id="sobre">
+           <h3>Sobre mim</h3>
+           <p>
+            Olá! Sou Henrique Silva, estudante de Análise e Desenvolvimento de Sistemas e apaixonado por tecnologia. Atualmente estou em transição da área de Logística para a área de Desenvolvimento de Software, buscando minha primeira oportunidade em TI. Ao longo da minha trajetória profissional, desenvolvi habilidades como organização, liderança, comunicação e resolução de problemas, que hoje levo para o universo da programação. Estou me dedicando diariamente aos estudos de Desenvolvimento Full Stack, criando projetos para colocar em prática meus conhecimentos e evoluir constantemente como desenvolvedor. Meu objetivo é construir soluções que façam a diferença, aprender com profissionais experientes e crescer junto com a equipe da qual fizer parte.
+         </p>
+         <h4>Hobbies</h4>
+
+         <section id="lista">
+ <ul>
+           <li>Jogar futebol no meus dias livres </li>
+          <li>Passear com minha namorada </li>
+          <li> Assistir filmes e séries </li>
+            </ul>
+
+
+</Section>
+
+        </section>
+        <section id="formacao">
+           <h3>Formação</h3>
+           <p>
+            Atualmente estou cursando Análise e Desenvolvimento de Sistemas pela UNINTER, onde venho construindo uma base sólida em programação, banco de dados, desenvolvimento de software e tecnologias voltadas ao mercado de TI. Além da graduação, busco ampliar meus conhecimentos por meio da Formação Full Stack da Rocketseat, do Bootcamp Bradesco na DIO e de um curso de inglês com professora particular, acreditando que o aprendizado contínuo é essencial para minha evolução como desenvolvedor e para os desafios da área de tecnologia.
+           </p>
+
+           <section id="portfolio">
+    <h3>Portfólio</h3>
+  
+
+            <strong>Projeto de receita (Full Stack)</strong>: Página de receita desenvolvida com HTML e CSS durante a Formação Full Stack. Apresenta uma receita com [ingredientes, modo de preparo, imagens e me ajudou a praticar estruturação de páginas e estilização.<br>
+            <a class="link-verde" href="https://github.com/HenriqueS9/Projeto-de-receita---Full-Stack" target="_blank" rel="noopener noreferrer">Ver código</a>
+     
+</section>
+
+
+
+
+        </section>
+        <section id="cursos">
+           <h3>Cursos</h3>
+           <section id="lista">
+           <ul>
+           <li>Formação Full Stack, Rocketseat (em andamento) </li>
+          <li>Bootcamp Bradesco, DIO - Digital Innovation One (em andamento) </li>
+          <li>Lógica de Programação (concluído)</li>
+          <li>Programação Orientada a Objetos (concluído)</li>
+          <li>Informática Básica (concluído)</li>
+            </ul>
+           </section>
+        </section>
+       </main>
+
+
+       <section id="contato">
+
+         <h3>Contato</h3>
+       <footer>
+        <a href="https://github.com/HenriqueSilva" target="_blank" rel="noopener noreferrer">
+       <img src="./img/github.svg"></img>
+          <p>GitHub</p>
+        </a>
+         
+        <a href="https://www.linkedin.com/in/henrique-fernandess/" target="_blank" rel="noopener noreferrer">
+       <img src="./img/linkedin.svg"></img>
+          <p>Linkedin</p>
+        </a>
+       </footer>
+    </div>
+    </Section>
+<section id="contato">
+                <h3>Contato</h3>
+                <p>Quer conversar? Preencha o formulário abaixo.</p>
+ 
+                <!-- novalidate: desativa a validação do navegador, quem valida é o nosso JavaScript -->
+                <form id="form-contato" novalidate>
+                    <label for="nome">Nome</label>
+                    <input type="text" id="nome" name="nome" autocomplete="name">
+                    <span class="erro" id="erro-nome"></span>
+ 
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" autocomplete="email">
+                    <span class="erro" id="erro-email"></span>
+ 
+                    <label for="mensagem">Mensagem</label>
+                    <textarea id="mensagem" name="mensagem" rows="5"></textarea>
+                    <span class="erro" id="erro-mensagem"></span>
+ 
+                    <button type="submit">Enviar mensagem</button>
+ 
+                    <!-- Aqui aparece a mensagem de sucesso ou de erro geral -->
+                    <p id="status-envio" role="status"></p>
+                </form>
+            </section>
+        </main>
+    
+    
+</body>
+</html>
